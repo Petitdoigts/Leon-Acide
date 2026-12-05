@@ -24,8 +24,5 @@
 <h2>Contrôle et réversibilité</h2>
 <p>Analyse préalable, confirmation des opérations sensibles, sauvegardes et quarantaine selon les fonctionnalités. Le moteur indépendant Edge est en cours de validation ; il vise à détecter le retour du navigateur tout en préservant WebView2.</p>
 
-<h2>Compilation</h2>
-<p>Extraire les sources sous Windows, consulter les prérequis du projet puis lancer <code>Compiler_EXE.cmd</code>.</p>
-<p><strong>Licence :</strong> à définir.</p>
 <hr>
 <div align="center"><strong>Copyright © 2026 Petitdoigts</strong><br><a href="https://petitdoigts.fr/">petitdoigts.fr</a></div>
